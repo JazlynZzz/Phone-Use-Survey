@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Phone Use Survey / 手机使用问卷</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        max-width: 800px;
+        margin: auto;
+        line-height: 1.6;
+    }
+    .language-buttons {
+        margin-bottom: 20px;
+    }
+    button {
+        padding: 10px 18px;
+        margin-right: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 6px;
+        background-color: #007bff;
+        color: white;
+    }
+    button:hover {
+        background-color: #0056b3;
+    }
+    #successMsg {
+        display: none;
+        color: green;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<h1> Phone Use Survey / 手机使用问卷</h1>
+
+<div class="language-buttons">
+    <button onclick="showEnglish()">English</button>
+    <button onclick="showChinese()">中文</button>
+</div>
+
+<form id="surveyForm">
+
+<!-- English Survey -->
+<div id="englishSurvey">
+
+<h2>Section 1 — Phone Use When Alone</h2>
+
+<p><strong>1. When you are alone, how often do you check your phone?</strong></p>
+<label><input type="radio" name="q1" value="1-5 min" required> Every 1–5 minutes</label><br>
+<label><input type="radio" name="q1" value="5-15 min"> Every 5–15 minutes</label><br>
+<label><input type="radio" name="q1" value="15-30 min"> Every 15–30 minutes</label><br>
+<label><input type="radio" name="q1" value=">1 hour"> Less than once per hour</label><br><br>
+
+<p><strong>2. Importance of your phone when alone:</strong></p>
+<label><input type="radio" name="q2" value="Extremely important" required> Extremely important</label><br>
+<label><input type="radio" name="q2" value="Important"> Important but not essential</label><br>
+<label><input type="radio" name="q2" value="Somewhat important"> Somewhat important</label><br>
+<label><input type="radio" name="q2" value="Not important"> Not very important</label><br><br>
+
+<p><strong>3. What do you mainly use your phone for? (Select all that apply)</strong></p>
+<label><input type="checkbox" name="q3" value="Social media"> Social media</label><br>
+<label><input type="checkbox" name="q3" value="Video/streaming"> Video/streaming</label><br>
+<label><input type="checkbox" name="q3" value="Messaging"> Messaging</label><br>
+<label><input type="checkbox" name="q3" value="Work/study"> Work/study</label><br>
+<label><input type="checkbox" name="q3" value="Gaming"> Gaming</label><br>
+<label><input type="checkbox" name="q3" value="Music/podcasts"> Music/podcasts</label><br>
+<label><input type="checkbox" name="q3" value="Other"> Other</label><br><br>
+
+<p><strong>4. If your phone dies when alone, you feel:</strong></p>
+<label><input type="radio" name="q4" value="Very anxious" required> Very anxious</label><br>
+<label><input type="radio" name="q4" value="Uncomfortable"> Slightly uncomfortable</label><br>
+<label><input type="radio" name="q4" value="Neutral"> Neutral</label><br>
+<label><input type="radio" name="q4" value="Relieved"> Relieved/relaxed</label><br><br>
+
+
+<h2>Section 2 — Phone Use Around Others</h2>
+
+<p><strong>5. When with friends/family, how often do you check your phone?</strong></p>
+<label><input type="radio" name="q5" value="Almost never" required> Almost never</label><br>
+<label><input type="radio" name="q5" value="Every 30 min"> About every 30 minutes</label><br>
+<label><input type="radio" name="q5" value="10-15 min"> Every 10–15 minutes</label><br>
+<label><input type="radio" name="q5" value="Same as alone"> As frequently as when alone</label><br><br>
+
+<p><strong>6. Do you intentionally reduce phone use around others?</strong></p>
+<label><input type="radio" name="q6" value="Completely" required> Yes, completely</label><br>
+<label><input type="radio" name="q6" value="Significantly"> Yes, significantly</label><br>
+<label><input type="radio" name="q6" value="Sometimes"> Sometimes</label><br>
+<label><input type="radio" name="q6" value="No"> No</label><br><br>
+
+<p><strong>7. How important is your phone around others?</strong></p>
+<label><input type="radio" name="q7" value="Not important" required> Not important</label><br>
+<label><input type="radio" name="q7" value="Slightly important"> Slightly important</label><br>
+<label><input type="radio" name="q7" value="Moderately important"> Moderately important</label><br>
+<label><input type="radio" name="q7" value="Same as alone"> Same as when alone</label><br><br>
+
+<p><strong>8. If you receive a message while with others, you:</strong></p>
+<label><input type="radio" name="q8" value="Ignore" required> Ignore it</label><br>
+<label><input type="radio" name="q8" value="Check briefly"> Check briefly but don’t reply</label><br>
+<label><input type="radio" name="q8" value="Check and sometimes reply"> Check and sometimes reply</label><br>
+<label><input type="radio" name="q8" value="Immediately reply"> Immediately check and reply</label><br><br>
+
+
+<h2>Section 3 — Reflection</h2>
+
+<p><strong>9. Difference in phone dependence:</strong></p>
+<label><input type="radio" name="q9" value="Significant" required> Significant difference</label><br>
+<label><input type="radio" name="q9" value="Some"> Some difference</label><br>
+<label><input type="radio" name="q9" value="Slight"> Slight difference</label><br>
+<label><input type="radio" name="q9" value="None"> No difference</label><br><br>
+
+<p><strong>10. One sentence describing your phone use:</strong></p>
+<textarea name="q10" rows="3" required></textarea><br><br>
+
+</div>
+
+
+
+
+<!-- Chinese Survey -->
+<div id="chineseSurvey" style="display:none;">
+
+<h2>第一部分：独处时的手机使用情况</h2>
+
+<p><strong>1. 当你独自一人时，你多久会看一次手机？</strong></p>
+<label><input type="radio" name="q1" value="1-5 分钟"> 每 1–5 分钟</label><br>
+<label><input type="radio" name="q1" value="5-15 分钟"> 每 5–15 分钟</label><br>
+<label><input type="radio" name="q1" value="15-30 分钟"> 每 15–30 分钟</label><br>
+<label><input type="radio" name="q1" value="1 小时以上"> 超过 1 小时才会看一次</label><br><br>
+
+<p><strong>2. 独处时手机对你的重要性：</strong></p>
+<label><input type="radio" name="q2" value="非常重要"> 非常重要</label><br>
+<label><input type="radio" name="q2" value="重要"> 重要但不是必须</label><br>
+<label><input type="radio" name="q2" value="一般"> 有一点重要</label><br>
+<label><input type="radio" name="q2" value="不重要"> 不太重要</label><br><br>
+
+<p><strong>3. 你主要用手机做什么？（可多选）</strong></p>
+<label><input type="checkbox" name="q3" value="社交媒体"> 社交媒体</label><br>
+<label><input type="checkbox" name="q3" value="视频"> 看视频/追剧</label><br>
+<label><input type="checkbox" name="q3" value="聊天"> 聊天通讯</label><br>
+<label><input type="checkbox" name="q3" value="学习"> 工作/学习</label><br>
+<label><input type="checkbox" name="q3" value="游戏"> 游戏</label><br>
+<label><input type="checkbox" name="q3" value="音乐"> 音乐/播客</label><br>
+<label><input type="checkbox" name="q3" value="其他"> 其他</label><br><br>
+
+<p><strong>4. 如果独处时手机没电，你会感觉：</strong></p>
+<label><input type="radio" name="q4" value="焦虑"> 非常焦虑</label><br>
+<label><input type="radio" name="q4" value="不舒服"> 有点不舒服</label><br>
+<label><input type="radio" name="q4" value="普通"> 普通</label><br>
+<label><input type="radio" name="q4" value="放松"> 放松轻松</label><br><br>
+
+<h2>第二部分：与他人相处时的手机使用</h2>
+
+<p><strong>5. 和朋友或家人在一起时，你多久看一次手机？</strong></p>
+<label><input type="radio" name="q5" value="几乎不看"> 几乎不看</label><br>
+<label><input type="radio" name="q5" value="30 分钟"> 大约 30 分钟看一次</label><br>
+<label><input type="radio" name="q5" value="10-15 分钟"> 每 10–15 分钟</label><br>
+<label><input type="radio" name="q5" value="一样"> 和独处时一样</label><br><br>
+
+<p><strong>6. 你会减少使用手机吗？</strong></p>
+<label><input type="radio" name="q6" value="完全减少"> 会，几乎不看</label><br>
+<label><input type="radio" name="q6" value="明显减少"> 会，明显减少</label><br>
+<label><input type="radio" name="q6" value="偶尔"> 偶尔</label><br>
+<label><input type="radio" name="q6" value="不会"> 不会</label><br><br>
+
+<p><strong>7. 在别人面前手机的重要性：</strong></p>
+<label><input type="radio" name="q7" value="不重要"> 不重要</label><br>
+<label><input type="radio" name="q7" value="略重要"> 略微重要</label><br>
+<label><input type="radio" name="q7" value="一般"> 一般重要</label><br>
+<label><input type="radio" name="q7" value="一样"> 和独处一样重要</label><br><br>
+
+<p><strong>8. 收到消息你会：</strong></p>
+<label><input type="radio" name="q8" value="不看"> 不看</label><br>
+<label><input type="radio" name="q8" value="看但不回"> 看但不回复</label><br>
+<label><input type="radio" name="q8" value="偶尔回复"> 看并偶尔回复</label><br>
+<label><input type="radio" name="q8" value="立即回复"> 立即回复</label><br><br>
+
+
+<h2>第三部分：反思</h2>
+
+<p><strong>9. 你觉得差异大吗？</strong></p>
+<label><input type="radio" name="q9" value="大"> 差别非常大</label><br>
+<label><input type="radio" name="q9" value="有一点大"> 有差但不大</label><br>
+<label><input type="radio" name="q9" value="小"> 不明显</label><br>
+<label><input type="radio" name="q9" value="无"> 没有差别</label><br><br>
+
+<p><strong>10. 一句话描述你的手机关系：</strong></p>
+<textarea name="q10" rows="3"></textarea><br><br>
+
+</div>
+
+<button type="submit">Submit / 提交</button>
+<div id="successMsg">✔ Thank you! Your response has been recorded.</div>
+
+</form>
+
+<script>
+const API_URL = "https://script.google.com/macros/s/AKfycbx80nuXBgZ9gwP5wNSYYvoa9TjIBMorv2sTVzx1QdCERpnPwlf3ol9AxpS48OlwOYc/exec"; // ← URL
+
+// form submission
+document.getElementById("surveyForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const formData = new FormData(e.target);
+
+    // Collect multiple checkbox values into array
+    let q3Values = [];
+    document.querySelectorAll('input[name="q3"]:checked').forEach(c => q3Values.push(c.value));
+
+    const data = Object.fromEntries(formData.entries());
+    data.q3 = q3Values.join(", "); // merge checkbox answers
+
+    await fetch(API_URL, {
+        method: "POST",
+        body: JSON.stringify(data),
+    });
+
+    document.getElementById("successMsg").style.display = "block";
+    e.target.reset();
+});
+
+// language toggle
+function showEnglish() {
+    document.getElementById("englishSurvey").style.display = "block";
+    document.getElementById("chineseSurvey").style.display = "none";
+}
+
+function showChinese() {
+    document.getElementById("englishSurvey").style.display = "none";
+    document.getElementById("chineseSurvey").style.display = "block";
+}
+</script>
+
+</body>
+</html>
